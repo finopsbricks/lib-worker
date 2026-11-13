@@ -1,6 +1,7 @@
 # Add OpenRouter LLM client to lib-worker
 
 ## Status: SUPERSEDED by [ai-sdk-adoption.md](ai-sdk-adoption.md)
+## Priority: P4: marked SUPERSEDED by ai-sdk-adoption.md
 
 Add a `runLLM()` utility that calls OpenRouter's chat completions API, providing a portable alternative to `runClaude()` that doesn't depend on the Claude CLI being installed.
 

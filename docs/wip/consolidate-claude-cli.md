@@ -1,6 +1,7 @@
 # Consolidate claude-cli into lib-worker
 
 ## Status: SUPERSEDED by [ai-sdk-adoption.md](ai-sdk-adoption.md)
+## Priority: P4: marked SUPERSEDED by ai-sdk-adoption.md
 
 Move `runClaude()` from per-worker `src/utils/claude-cli.js` into `@fob/lib-worker`, replace the hand-rolled `child_process.spawn` wrapper with `execa`, and migrate all consumer repos.
 
