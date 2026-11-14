@@ -2,6 +2,7 @@
 
 ## Status: IN PROGRESS (~40%)
 ## Priority: P4: discovery exists in lib-worker; workers keep their manual step registries, which work
+## Bet: finopsbricks
 
 Replace explicit step registry (`steps/index.js`) in worker repos with automatic filesystem-based discovery, using the `slug` field already present in `defineStep()` definitions. Mirrors the parser discovery pattern in the statements app.
 

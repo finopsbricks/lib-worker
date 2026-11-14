@@ -2,6 +2,7 @@
 
 ## Status: IN PROGRESS (~90%) — code done and released; only the worker-alex deploy on its host (alex-pc) remains
 ## Priority: P3: released; worker-alex intakes still wait on the hourly cron until it is deployed on its host
+## Bet: finopsbricks
 
 Let a line-head (intake) station be triggered by the worker the moment its inbox has something in it, instead of on an hourly cron. A second, separate watcher in `@fob/lib-worker` polls one declared path per station — a folder (worker-chisel `BK-DI0`) or a file (worker-alex `CAR0`, `M0`, `Y0`) — and triggers a run when that path is non-empty. It does not touch the bin-watcher.
 
