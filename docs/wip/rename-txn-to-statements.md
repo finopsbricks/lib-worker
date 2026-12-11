@@ -110,10 +110,10 @@ Single coordinated update: rename in lib-worker, release new version, update all
 - [ ] `apps/orchestrator.finopsbricks.com/CLAUDE.md` — update txn app reference
 - [ ] `apps/orchestrator.finopsbricks.com/docs/architecture/*.md` — update "txn app" references (5 files)
 - [ ] `apps/orchestrator.finopsbricks.com/docs/wip/ideas/api-docs.md` — update txn.fobrix.com references
-- [ ] `lib/lib-ui/README.md` — update txn.fobrix.com reference
-- [ ] `lib/lib-ui/CLAUDE.md` — update txn app reference
-- [ ] `lib/lib-ui/docs/wip/*.md` — update txn references (2 files)
-- [ ] `lib/lib-ui/docs/architecture/no-build-step.md` — update txn reference
+- [ ] `~/ec2code/alex/lib-ui/README.md` — update txn.fobrix.com reference
+- [ ] `~/ec2code/alex/lib-ui/CLAUDE.md` — update txn app reference
+- [ ] `~/ec2code/alex/lib-ui/docs/wip/*.md` — update txn references (2 files)
+- [ ] `~/ec2code/alex/lib-ui/docs/architecture/no-build-step.md` — update txn reference
 - [ ] `cli/CLAUDE.md` — update txn app reference
 
 ---
