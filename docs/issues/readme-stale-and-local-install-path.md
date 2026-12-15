@@ -12,7 +12,7 @@
 
 ## What We Hit
 
-Found in the thin README rollout (engineering-standards `docs/wip/thin-app-readmes.md`), 2026-12-16, by the session that thinned this repo's README.
+Found in the thin README rollout (the rule: engineering-standards `principles/documentation/structure/thin-readme.md`), 2026-12-16, by the session that thinned this repo's README.
 
 - **README:** `:3`, `:9`, `:18`.
 - **Code:** `src/steps/` holds only `move_files.js`; `src/worker.js:36,111,145,184` and `src/validate-env.js:38` default to `http://localhost:3000`.
