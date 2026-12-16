@@ -5,8 +5,9 @@
 This file only points. Each fact about this repo has one home, listed below. Write a new fact
 in its home, not here.
 
-- **What it is, install, env vars, exports, usage:** `README.md` (imported above), the `scripts`
-  in `package.json`, and `.env.example`.
+- **What it is, install, usage:** `README.md` (imported above). Exports: `src/index.js`. Env
+  vars: `.env.example` and `docs/architecture/environment-variables.md`. Commands: the `scripts`
+  in `package.json`.
 - **How it works, and the rules its code must keep:** `docs/architecture/`. Read the notes for
   an area before you change code there.
 - **Everything else:** `docs/`, one folder per kind. `ls docs/` shows which this repo has.
