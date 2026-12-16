@@ -3,7 +3,7 @@
  *
  * Built on the existing orchestratorGet/orchestratorPost primitives rather
  * than the deprecated runProcess() (which hits /api/v1/processes/:id/run —
- * a delegate-only alias, see apps/orchestrator.finopsbricks.com's own
+ * a delegate-only alias, see the archived orchestrator.finopsbricks.com repo's own
  * @deprecated comment there — the canonical route is /api/v1/stations/:id/run).
  */
 
