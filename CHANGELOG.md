@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- JSDoc types that broke a dependent worker's `tsc` type check (4 errors in worker-template's CI): `StepDefinition` declares the `_file` property `discoverSteps()` sets, `discoverSteps()` and `createGetHandler()` type their steps as `StepDefinition<any, any>`, and `serializeError` in `workpiece-station.js` reads an Error's extra properties through a cast instead of a `@ts-expect-error`. No runtime change.
+
 ## [0.35.0] - 2026-10-03
 
 ### Added

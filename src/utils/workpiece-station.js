@@ -153,8 +153,7 @@ function serializeError(err, failed_at) {
   };
   for (const key of Object.getOwnPropertyNames(err)) {
     if (key === 'name' || key === 'message' || key === 'stack') continue;
-    // @ts-expect-error - dynamic property access on Error
-    out[key] = err[key];
+    out[key] = /** @type {Record<string, unknown>} */ (/** @type {unknown} */ (err))[key];
   }
   return out;
 }

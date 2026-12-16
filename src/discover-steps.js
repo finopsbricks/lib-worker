@@ -37,10 +37,11 @@ function findStepFiles(dir) {
  * Duplicate slugs throw at startup.
  *
  * @param {string} steps_dir - Absolute path to the steps/ directory
- * @returns {Promise<Object<string, import('./define-step.js').StepDefinition>>} slug → step definition
+ * @returns {Promise<Object<string, import('./define-step.js').StepDefinition<any, any>>>} slug → step definition
  */
 export async function discoverSteps(steps_dir) {
   const step_files = findStepFiles(steps_dir);
+  /** @type {Object<string, import('./define-step.js').StepDefinition<any, any>>} */
   const steps = {};
 
   for (const file_path of step_files) {
@@ -82,7 +83,7 @@ export async function discoverSteps(steps_dir) {
  * Create a getHandler function from discovered steps.
  * Drop-in replacement for the manually-maintained getHandler in worker repos.
  *
- * @param {Object<string, import('./define-step.js').StepDefinition>} steps - From discoverSteps()
+ * @param {Object<string, import('./define-step.js').StepDefinition<any, any>>} steps - From discoverSteps()
  * @returns {(step_type: string) => Function|null}
  */
 export function createGetHandler(steps) {

@@ -35,6 +35,7 @@ import { resolveConfig } from './utils/config-resolver.js';
  * @property {(config: TInput, context: StepContext) => Promise<TOutput>} execute - Step implementation
  * @property {boolean} [enabled] - Whether this step is discoverable (default: true)
  * @property {boolean} [__isStepDefinition] - Internal marker for type detection
+ * @property {string} [_file] - Path relative to the steps dir; set by discoverSteps()
  */
 
 /**
