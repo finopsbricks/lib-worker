@@ -2,7 +2,7 @@
 
 ## Status: OPEN
 ## Priority: P3: the repo is public, so client worker names are visible to anyone; the stale notes cost a reader time but break nothing, and the lib is in maintenance only
-## Bet: none
+## Project: platform
 ## App: lib-worker
 ## Role: sor-engineer
 
