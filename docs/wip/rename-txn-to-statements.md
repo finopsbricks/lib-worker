@@ -2,7 +2,7 @@
 
 ## Status: NOT STARTED
 ## Priority: P4: lib-worker no longer exports a txn client (workers moved to @fob/stm)
-## Project: platform
+## Project: libraries
 
 Rename the `txn` API client export to `statements` in lib-worker, release a new version, and update all consuming workers. No backward compatibility — clean rename.
 

@@ -2,7 +2,7 @@
 
 ## Status: NOT STARTED
 ## Priority: P4: stations keep one handler per workpiece today; this records challenges for later
-## Project: platform
+## Project: libraries
 
 Today every per-item station body must live in a single `defineStep` handler. A station with a logical pipeline (e.g. "extract → validate → dedupe") cannot split that pipeline across multiple steps while still conforming to the workpiece-mode bin contract. This WIP captures the challenges that block a multi-step contract so a future implementer can pick it up with full context.
 
